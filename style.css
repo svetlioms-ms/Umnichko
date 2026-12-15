@@ -72,3 +72,4 @@ dialog input { width: 100%; padding: 12px; font-size: 22px; text-align: center; 
 .keys button { flex: 1 0 auto; min-width: 38px; padding: 8px 0; background: #f2f2f7; font-size: 19px; font-weight: 700; }
 .quick { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
 .quick button { padding: 8px 6px; }
+[hidden] { display: none !important; }
