@@ -8,7 +8,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 
@@ -27,6 +27,7 @@
   <header id="chatHeader" class="chathead">
     <button id="back" class="ghost light" aria-label="Назад">←</button>
     <div id="chatTitle"></div>
+    <button id="newChat" class="ghost light newchat" aria-label="Нов разговор">✨ Нов</button>
   </header>
   <div id="messages"></div>
   <div class="dock">
@@ -77,6 +78,15 @@
         <option value="claude-haiku-5-5">Claude Haiku 5.5: най-евтин</option>
       </select>
     </label>
+    <label>Пази разговорите в приложението
+      <select id="setKeep">
+        <option value="0">Не пази (всеки път започва отначало)</option>
+        <option value="3">3 часа</option>
+        <option value="24">1 ден</option>
+        <option value="72">3 дни</option>
+        <option value="168">1 седмица</option>
+      </select>
+    </label>
     <label>Напомняне за почивка след (минути, 0 = без)<input id="setBreak" type="number" min="0" max="180"></label>
     <button class="primary wide">Запази</button>
     <p id="saved" class="ok" hidden>✓ Запазено</p>
@@ -95,6 +105,6 @@
   </form>
 </dialog>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

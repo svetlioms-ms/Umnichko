@@ -1,5 +1,5 @@
 // Network-first; always revalidate with the server so updates appear right away.
-const C = "umnichko-v5";
+const C = "umnichko-v6";
 const FILES = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(C).then((c) => Promise.all(FILES.map((f) => fetch(f, { cache: "reload" }).then((r) => c.put(f, r))))));
